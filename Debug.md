@@ -7,7 +7,13 @@ One of the eaiest unit tests would be to run the testropa.py module. This calcul
 
 ## Checking the unformatted binary files from fortran.
 
-Load zuf90.py and call the readf90 function. 
+Load `zfortranread.py` and call the readf90 function. 
+
+```
+run zfortranread.py
+df = asdf(file[1]) 
+df.OH.plot()
+```
 
 
 ## Which mechanism? (provided you have named your mechanisms)
