@@ -14,7 +14,7 @@ First the `fitobs` package must be run to generate the cubic splines and `includ
 
 Next the model needs to be recompiled using `make`.
 
-When running the model we may use the `-o` flag - The `-s` flag must NOT be set. The model constrains the runs to the diurnal for the number of whole days defined by the SPINUP variable within the initial conditions and then proceeds until it finishes. If `-2` is given as a timestep, we run constraining to observations only to steady state or 1 year (whichever comes first).
+When running the model we may use the `-o` flag - The `-s` flag must NOT be set. The model constrains the runs to the diurnal for the number of whole days defined by the SPINUP variable within the initial conditions and then proceeds until it finishes.
 
 
 
