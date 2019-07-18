@@ -1,4 +1,3 @@
-# Emissions, Deposisions and Constraing to observation
 
 ## Emissions
 For emissions, just add equations with the `EMISS -> species @ rate` format. Emiss is always constrained. 
